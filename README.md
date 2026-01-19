@@ -1,2 +1,30 @@
-# RoadvisionAi-Road-Extraction-
-End-to-end automatic road extraction pipeline from Sentinel-2 Level-2A imagery using image-based segmentation and OpenStreetMap road naming (New Delhi, India).
+# Automatic Road Centerline Extraction
+
+## Overview
+This project extracts road centerlines from AI-generated raster skeletons and enriches them with OpenStreetMap (OSM) attributes.
+
+## Final Outputs
+- roads_centerlines_final_clean.geojson
+- roads_centerlines_enriched.geojson
+
+## Methodology
+1. Skeleton raster extraction
+2. Vectorization into LineStrings
+3. Topology cleanup
+4. Duplicate removal
+5. Length filtering
+6. OSM spatial join
+7. Confidence score computation
+
+## Confidence Score
+confidence = length(segment) / max_length
+
+## Limitations
+- No deep learning segmentation
+- No accuracy metrics
+- Heuristic confidence
+- CRS metadata warning (GeoJSON export)
+
+## Environment
+- Python (geopandas, rasterio, shapely)
+- QGIS 3.x

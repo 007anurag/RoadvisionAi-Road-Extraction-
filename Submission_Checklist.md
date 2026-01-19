@@ -1,0 +1,11 @@
+# Submission Checklist
+- Skeleton extracted
+- Raster vectorized
+- Duplicate geometries removed
+- Topology fixed
+- Short segments filtered
+- OSM attributes joined
+- Confidence score added
+- Final GeoJSON exported
+- README included
+- Technical report included

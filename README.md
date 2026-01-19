@@ -28,3 +28,20 @@ confidence = length(segment) / max_length
 ## Environment
 - Python (geopandas, rasterio, shapely)
 - QGIS 3.x
+## Submission Guidelines
+
+- **Repository Link:**  
+  https://github.com/007anurag/RoadvisionAi-Road-Extraction-
+
+- **Execution Instructions:**  
+  Provided in this README under the “Execution Instructions” section.
+
+- **Sample Outputs:**  
+  Included in this repository:
+  - `roads_centerlines_enriched.geojson`
+
+- **Hardware Used:**  
+  - CPU: Intel Core i7  
+  - GPU: Not used  
+  - RAM: 16 GB  
+  - OS: Windows 11  
